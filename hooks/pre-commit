@@ -1,0 +1,5 @@
+#!/bin/sh
+python -m ruff check . || exit 1
+python -m ruff format --check . || exit 1
+python -m pytest -q || exit 1
+exit 0
